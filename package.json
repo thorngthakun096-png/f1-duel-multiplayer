@@ -1,0 +1,13 @@
+{
+  "name": "f1-duel-multiplayer-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket room and state relay server for F1 Duel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
